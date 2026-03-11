@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GenAI Platform</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">GenAI Platform</div>
+
+<nav>
+<a href="#">Chat</a>
+<a href="#">Website Builder</a>
+</nav>
+
+</header>
+
+
+<main class="main-container">
+
+<div class="card">
+
+<h2>AI Chat</h2>
+
+<textarea id="chatPrompt" placeholder="Ask something..."></textarea>
+
+<button onclick="sendChat()">Ask AI</button>
+
+<!-- <pre id="chatResponse"></pre> -->
+<div id="chatResponse" class="chat-box"></div>
+
+</div>
+
+
+<div class="card">
+
+<h2>AI Website Generator</h2>
+
+<textarea id="sitePrompt" placeholder="Describe the website you want..."></textarea>
+
+<button onclick="generateSite()">Generate Website</button>
+
+<div id="siteResult"></div>
+
+</div>
+
+</main>
+
+
+<footer>
+
+<p>© 2026 GenAI Platform | Built with FastAPI + Ollama</p>
+
+</footer>
+
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
